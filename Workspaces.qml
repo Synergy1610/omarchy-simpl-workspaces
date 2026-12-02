@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Hyprland
 import Quickshell.Io
-import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "IconRules.js" as IconRules
 
@@ -348,7 +348,7 @@ BarWidget {
       Text {
         id: separator
         text: "|"
-        color: root.bar ? root.bar.barForeground : Color.foreground
+        color: root.bar ? root.bar.barForeground : Commons.Color.foreground
         font.family: root.bar ? root.bar.fontFamily : Style.font.family
         font.pixelSize: Style.font.body
         opacity: 0.45
@@ -382,7 +382,7 @@ BarWidget {
           text: modelData.glyph
           font.family: "JetBrainsMono Nerd Font"
           font.pixelSize: root.iconSize
-          color: root.bar ? root.bar.barForeground : Color.foreground
+          color: root.bar ? root.bar.barForeground : Commons.Color.foreground
           opacity: root.bar && Hyprland.activeToplevel === modelData.toplevel ? 1 : 0.75
         }
 

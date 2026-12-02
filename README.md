@@ -32,7 +32,16 @@ Then place it on the bar:
 omarchy bar put soorya.simpl-workspaces --section left --index 1
 ```
 
-## Settings
+## Dependencies
+
+- Omarchy 4.5 / 4.6+ with the Quickshell-based bar (`omarchy-shell`).
+- Hyprland 0.56+ (the widget reads window and workspace state from Hyprland).
+- A Nerd Font installed — `"JetBrainsMono Nerd Font"` is used for the app glyphs
+  (included by default in Omarchy). To use a different one, change the
+  `font.family` of the glyph `Text` in `Workspaces.qml`.
+- No extra packages, services, or root privileges.
+
+## Removal
 
 Stored on the widget's entry in `~/.config/omarchy/shell.json`:
 
@@ -43,6 +52,13 @@ Stored on the widget's entry in `~/.config/omarchy/shell.json`:
 
 ```sh
 omarchy bar set soorya.simpl-workspaces showWindowIcons false --json
+```
+
+To remove the plugin entirely:
+
+```sh
+omarchy plugin disable soorya.simpl-workspaces
+omarchy plugin remove soorya.simpl-workspaces --yes
 ```
 
 ## Adding an app glyph
