@@ -3,7 +3,7 @@
 An Omarchy bar widget that combines workspace indicators with the open apps of
 the active workspace — one widget, no separate taskbar.
 
-![Simpl Workspaces in the Omarchy bar](screenshots/multi-workspace.png)
+![Simpl Workspaces in the Omarchy bar](screenshots/bar-with-apps.png)
 
 ## Features
 
@@ -18,7 +18,7 @@ the active workspace — one widget, no separate taskbar.
   cycle its layout; click an app glyph to focus that window.
 - Hover an app glyph for its window title.
 
-![Full desktop with several apps open](screenshots/desktop.png)
+![Full desktop with several apps open](screenshots/desktop-apps.png)
 
 ## Install
 
