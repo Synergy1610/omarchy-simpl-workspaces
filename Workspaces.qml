@@ -340,9 +340,10 @@ BarWidget {
     // Separator between workspace numbers and the app glyphs.
     Item {
       visible: root.showSeparator && root.currentWindows.length > 0
-      width: visible ? (separator.implicitWidth + Style.space(9)) : 0
+      width: visible ? (separator.implicitWidth + Style.space(7)) : 0
       height: root.barSize
       Layout.alignment: Qt.AlignVCenter
+      Layout.leftMargin: visible ? Style.space(2) : 0
 
       Text {
         id: separator

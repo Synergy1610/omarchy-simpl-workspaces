@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "author": "soorya",
   "license": "MIT",
+  "homepage": "https://github.com/Synergy1610/omarchy-simpl-workspaces",
   "description": "Per-monitor workspace indicators with Nerd Font glyphs for the open apps of the active workspace.",
   "kinds": [
     "bar-widget"

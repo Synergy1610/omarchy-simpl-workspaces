@@ -3,11 +3,13 @@
 An Omarchy bar widget that combines workspace indicators with the open apps of
 the active workspace — one widget, no separate taskbar.
 
+![Simpl Workspaces in the Omarchy bar](screenshots/multi-workspace.png)
+
 ## Features
 
 - Per-monitor workspace numbers (follows Omarchy's per-monitor workspace blocks).
 - Only occupied workspaces plus the home slot are shown; empty ones stay hidden.
-- Focused workspace shows its layout glyph (dwindle / scrolling / floating).
+- The focused workspace shows its layout glyph (dwindle / scrolling / floating).
 - A `|` separator followed by a Nerd Font glyph for each open window on the
   active workspace.
 - Glyphs are matched against the window title first, then the class, so a
@@ -16,10 +18,12 @@ the active workspace — one widget, no separate taskbar.
   cycle its layout; click an app glyph to focus that window.
 - Hover an app glyph for its window title.
 
+![Full desktop with several apps open](screenshots/desktop.png)
+
 ## Install
 
 ```sh
-omarchy plugin add <your-repo-url>.git --enable
+omarchy plugin add https://github.com/Synergy1610/omarchy-simpl-workspaces.git --enable
 ```
 
 Then place it on the bar:
