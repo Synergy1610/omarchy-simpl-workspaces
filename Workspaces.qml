@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Hyprland
 import Quickshell.Io
+import qs.Commons
 import qs.Commons as Commons
 import qs.Ui
 import "IconRules.js" as IconRules
