@@ -6,7 +6,7 @@
 // ORDER MATTERS: title-specific rules sit above generic browser rules.
 
 var rules = [
-  { pattern: "io.github.lgse.Strata|strata",                           icon: "󰝰" },
+  { pattern: "com.thisisgm.flea|flea",                                 icon: "󰝰" },
   { pattern: "ai.opencode.desktop|opencode|rune",                     icon: "" },
   { pattern: "org.jellyfin.JellyfinDesktop|jellyfin",                 icon: "󰼁" },
   { pattern: "chrome-claude.ai__-default|claude",                     icon: "󰭹" },

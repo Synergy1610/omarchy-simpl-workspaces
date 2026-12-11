@@ -43,7 +43,7 @@ BarWidget {
   }
 
   FileView {
-    path: (Quickshell.env("XDG_STATE_HOME") || Quickshell.env("HOME") + "/.local/state") + "/omarchy/monitor-workspaces"
+    path: (Quickshell.env("XDG_STATE_HOME") || Quickshell.env("HOME") + "/.local/state") + "/omarchy/monitors/workspaces"
     watchChanges: true
     printErrors: false
     onFileChanged: reload()
@@ -341,7 +341,7 @@ BarWidget {
     // Separator between workspace numbers and the app glyphs.
     Item {
       visible: root.showSeparator && root.currentWindows.length > 0
-      width: visible ? (separator.implicitWidth + Style.space(7)) : 0
+      width: visible ? (separator.implicitWidth + Style.space(4)) : 0
       height: root.barSize
       Layout.alignment: Qt.AlignVCenter
       Layout.leftMargin: visible ? Style.space(2) : 0
